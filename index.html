@@ -6,343 +6,318 @@
 <title>Ashutosh Building Material | Sakaldiha, Chandauli</title>
 <meta name="description" content="Ashutosh Building Material - Cement, Sariya (TMT Bars), Putti, Gitti, Balu and all construction supplies in Sakaldiha, Chandauli, UP. Call 8953673068.">
 
-<!-- Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-<!-- Tailwind CDN -->
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  if (typeof tailwind !== 'undefined') {
-  tailwind.config = {
-    theme: {
-      extend: {
-        colors: {
-          slate: {
-            950: '#0B1220',
-            900: '#101A2C',
-            800: '#1B2A45',
-            700: '#28385A',
-          },
-          amber: {
-            500: '#F2962E',
-            600: '#E37D11',
-          },
-          offwhite: '#FAF8F4',
-        },
-        fontFamily: {
-          display: ['Oswald', 'sans-serif'],
-          body: ['Inter', 'sans-serif'],
-        },
-      },
-    },
-  }
-  }
-</script>
-
 <style>
-  html { scroll-behavior: smooth; }
-  body { font-family: 'Inter', sans-serif; background-color: #FAF8F4; }
-  h1, h2, h3, h4, .font-display { font-family: 'Oswald', sans-serif; }
+:root{
+  --slate-950:#0B1220; --slate-900:#101A2C; --slate-800:#1B2A45; --slate-700:#28385A;
+  --amber-500:#F2962E; --amber-600:#E37D11;
+  --offwhite:#FAF8F4; --white:#FFFFFF;
+  --text-light:#CBD5E1; --text-muted:#94A3B8;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;background:var(--offwhite);color:#0F172A;line-height:1.5;overflow-x:hidden;}
+h1,h2,h3,h4,.font-display{font-family:'Oswald',sans-serif;}
+img{display:block;max-width:100%;}
+a{text-decoration:none;color:inherit;}
+button,input,textarea{font-family:inherit;}
+::-webkit-scrollbar{width:8px;}
+::-webkit-scrollbar-track{background:var(--offwhite);}
+::-webkit-scrollbar-thumb{background:var(--slate-700);border-radius:10px;}
 
-  /* Custom scrollbar */
-  ::-webkit-scrollbar { width: 8px; }
-  ::-webkit-scrollbar-track { background: #FAF8F4; }
-  ::-webkit-scrollbar-thumb { background: #28385A; border-radius: 10px; }
+.container{max-width:1200px;margin:0 auto;padding:0 20px;}
+.section{padding:90px 0;}
+@media(max-width:768px){.section{padding:60px 0;}}
 
-  /* Hero background */
-  .hero-bg {
-    background-image: linear-gradient(to bottom, rgba(11,18,32,0.85), rgba(11,18,32,0.92)), url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2000&auto=format&fit=crop');
-    background-size: cover;
-    background-position: center;
-    background-attachment: scroll;
-  }
+/* ---------- NAVBAR ---------- */
+.navbar{position:fixed;top:0;left:0;width:100%;z-index:999;background:rgba(11,18,32,0.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,0.1);transition:box-shadow .3s;}
+.navbar.scrolled{box-shadow:0 6px 24px rgba(0,0,0,0.25);}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 20px;height:72px;display:flex;align-items:center;justify-content:space-between;}
+.brand{display:flex;align-items:center;gap:12px;}
+.brand-icon{width:40px;height:40px;border-radius:10px;flex-shrink:0;border:1px solid rgba(255,255,255,0.2);
+  background-image:repeating-linear-gradient(45deg, var(--amber-500) 0 14px, var(--slate-950) 14px 28px);}
+.brand-text p{line-height:1.1;}
+.brand-title{color:#fff;font-size:18px;letter-spacing:0.05em;}
+.brand-sub{color:var(--amber-500);font-size:10px;font-weight:600;letter-spacing:0.25em;margin-top:-2px;}
+.nav-links{display:none;gap:32px;align-items:center;color:#E2E8F0;font-size:14px;font-weight:500;}
+.nav-links a{transition:color .25s;}
+.nav-links a:hover{color:var(--amber-500);}
+.nav-right{display:flex;align-items:center;gap:12px;}
+.btn-call-nav{display:none;align-items:center;gap:8px;background:var(--amber-500);color:var(--slate-950);font-weight:600;padding:11px 18px;border-radius:999px;font-size:14px;animation:pulseGlow 2.4s infinite;}
+.menu-btn{display:flex;background:none;border:none;color:#fff;padding:8px;cursor:pointer;}
+.mobile-menu{display:none;background:rgba(11,18,32,0.98);border-top:1px solid rgba(255,255,255,0.1);padding:18px 24px;flex-direction:column;gap:16px;}
+.mobile-menu.open{display:flex;}
+.mobile-menu a{color:#E2E8F0;font-weight:500;}
+.mobile-call{text-align:center;background:var(--amber-500);color:var(--slate-950);font-weight:600;padding:13px;border-radius:999px;margin-top:6px;}
 
-  /* Diagonal stripe accent (signature motif - like a hazard/site marker) */
-  .stripe-accent {
-    background-image: repeating-linear-gradient(45deg, #F2962E 0 14px, #0B1220 14px 28px);
-  }
+@media(min-width:1024px){
+  .nav-links{display:flex;}
+  .btn-call-nav{display:inline-flex;}
+  .menu-btn{display:none;}
+}
 
-  /* Glass navbar */
-  .glass-nav {
-    background: rgba(11, 18, 32, 0.72);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-  }
+@keyframes pulseGlow{0%,100%{box-shadow:0 0 0 0 rgba(242,150,46,.55);}50%{box-shadow:0 0 0 10px rgba(242,150,46,0);}}
 
-  .card-hover {
-    transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
-  }
-  .card-hover:hover {
-    transform: translateY(-6px) scale(1.015);
-    box-shadow: 0 20px 40px -12px rgba(11,18,32,0.25);
-  }
+/* ---------- HERO ---------- */
+.hero{
+  min-height:100vh;display:flex;align-items:center;padding:140px 0 80px;position:relative;
+  background-image:linear-gradient(to bottom, rgba(11,18,32,0.85), rgba(11,18,32,0.93)), url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2000&auto=format&fit=crop');
+  background-size:cover;background-position:center;
+}
+.hero-content{max-width:720px;}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--amber-500);font-weight:600;font-size:13px;letter-spacing:0.2em;text-transform:uppercase;margin-bottom:20px;border:1px solid rgba(242,150,46,0.4);border-radius:999px;padding:7px 18px;}
+.hero h1{color:#fff;font-size:42px;font-weight:700;line-height:1.08;letter-spacing:-0.01em;}
+.hero h1 span{color:var(--amber-500);}
+.hero p{color:#CBD5E1;font-size:17px;margin-top:22px;max-width:540px;line-height:1.7;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:16px;margin-top:34px;}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;padding:15px 28px;border-radius:999px;font-size:15px;transition:all .3s;cursor:pointer;border:none;}
+.btn-primary{background:var(--amber-500);color:var(--slate-950);}
+.btn-primary:hover{background:var(--amber-600);box-shadow:0 16px 32px rgba(242,150,46,0.3);transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.3);color:#fff;backdrop-filter:blur(4px);}
+.btn-ghost:hover{background:rgba(255,255,255,0.2);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px;max-width:480px;border-top:1px solid rgba(255,255,255,0.15);padding-top:28px;}
+.stat-num{color:var(--amber-500);font-size:30px;font-weight:700;}
+.stat-label{color:#94A3B8;font-size:12px;margin-top:4px;}
+.scroll-cue{display:none;position:absolute;bottom:32px;left:50%;transform:translateX(-50%);flex-direction:column;align-items:center;gap:8px;color:#94A3B8;}
+.scroll-cue span{font-size:11px;letter-spacing:0.2em;text-transform:uppercase;}
+@media(min-width:640px){.scroll-cue{display:flex;}}
+@media(min-width:640px){.hero h1{font-size:58px;}}
+@media(min-width:1024px){.hero h1{font-size:68px;}}
 
-  .reveal {
-    opacity: 0;
-    transform: translateY(24px);
-    transition: opacity .7s ease, transform .7s ease;
-  }
-  .reveal.is-visible {
-    opacity: 1;
-    transform: translateY(0);
-  }
+/* ---------- PRODUCT STRIP ---------- */
+.strip{background:var(--slate-950);padding:20px 0;border-top:1px solid rgba(242,150,46,0.2);border-bottom:1px solid rgba(242,150,46,0.2);}
+.strip-inner{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 40px;color:#CBD5E1;font-family:'Oswald',sans-serif;font-size:14px;text-transform:uppercase;letter-spacing:0.1em;}
+.strip-inner .dot{color:var(--amber-500);}
 
-  .btn-pulse {
-    animation: pulseGlow 2.4s infinite;
-  }
-  @keyframes pulseGlow {
-    0%, 100% { box-shadow: 0 0 0 0 rgba(242,150,46,0.55); }
-    50% { box-shadow: 0 0 0 10px rgba(242,150,46,0); }
-  }
+/* ---------- SECTION HEADERS ---------- */
+.sec-head{max-width:640px;margin:0 auto;text-align:center;}
+.sec-tag{color:var(--amber-600);font-weight:600;font-size:13px;letter-spacing:0.2em;text-transform:uppercase;}
+.sec-tag.light{color:var(--amber-500);}
+.sec-head h2{font-size:32px;font-weight:700;margin-top:12px;}
+.sec-head h2.white{color:#fff;}
+.sec-head p{color:#64748B;margin-top:16px;}
+.sec-head p.light{color:#94A3B8;}
+@media(min-width:640px){.sec-head h2{font-size:46px;}}
 
-  @media (prefers-reduced-motion: reduce) {
-    .reveal, .btn-pulse, .card-hover { animation: none !important; transition: none !important; }
-  }
+/* ---------- CALCULATOR ---------- */
+.calc-grid{margin-top:48px;display:grid;gap:28px;grid-template-columns:1fr;}
+.calc-card{background:var(--slate-900);border-radius:24px;padding:34px;box-shadow:0 20px 50px rgba(0,0,0,0.15);}
+.field-label{display:block;color:#CBD5E1;font-weight:500;margin-bottom:10px;}
+.field-box{display:flex;align-items:center;background:var(--slate-800);border-radius:16px;padding:16px 20px;border:1px solid var(--slate-700);transition:border-color .25s;}
+.field-box:focus-within{border-color:var(--amber-500);}
+.field-box input{background:transparent;border:none;color:#fff;font-size:22px;font-family:'Oswald',sans-serif;width:100%;outline:none;}
+.field-box input::placeholder{color:#64748B;}
+.field-box span{color:#94A3B8;font-weight:500;white-space:nowrap;}
+.calc-btn{width:100%;margin-top:26px;background:var(--amber-500);color:var(--slate-950);font-weight:600;padding:16px;border-radius:16px;border:none;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;transition:background .25s;}
+.calc-btn:hover{background:var(--amber-600);}
+.calc-note{color:#64748B;font-size:12px;margin-top:14px;line-height:1.6;}
+.calc-results{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.result-card{background:#fff;border-radius:18px;padding:24px;border:1px solid #E2E8F0;transition:transform .35s, box-shadow .35s;}
+.result-card:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 20px 40px rgba(11,18,32,0.15);}
+.result-icon{width:46px;height:46px;border-radius:12px;background:rgba(242,150,46,0.15);display:flex;align-items:center;justify-content:center;margin-bottom:14px;color:var(--amber-600);}
+.result-card .label{color:#64748B;font-size:14px;font-weight:500;}
+.result-card .value{font-family:'Oswald',sans-serif;font-size:28px;font-weight:700;margin-top:4px;}
+.result-card .unit{color:#94A3B8;font-size:12px;margin-top:2px;}
+@media(min-width:1024px){.calc-grid{grid-template-columns:2fr 3fr;}}
 
-  .ledger-row:nth-child(even) { background-color: #F4F0E8; }
+/* ---------- RATE CARD ---------- */
+.rate-section{background:var(--slate-950);position:relative;overflow:hidden;}
+.rate-wrap{position:relative;z-index:2;}
+.rate-table-box{margin-top:48px;background:var(--slate-900);border-radius:24px;overflow:hidden;border:1px solid var(--slate-800);}
+.rate-head{display:grid;grid-template-columns:2fr 1fr 1fr;background:var(--amber-500);color:var(--slate-950);font-family:'Oswald',sans-serif;font-weight:600;font-size:14px;padding:16px 24px;}
+.rate-head span:nth-child(2){text-align:center;}
+.rate-head span:nth-child(3){text-align:right;}
+.rate-row{display:grid;grid-template-columns:2fr 1fr 1fr;padding:16px 24px;font-size:14px;border-top:1px solid var(--slate-800);transition:background .2s;}
+.rate-row:nth-child(even){background:rgba(255,255,255,0.02);}
+.rate-row:hover{background:rgba(255,255,255,0.05);}
+.rate-row .item{color:#fff;font-weight:500;}
+.rate-row .unit{color:#94A3B8;text-align:center;}
+.rate-row .price{color:var(--amber-500);font-weight:600;text-align:right;font-family:'Oswald',sans-serif;}
+.rate-footer{padding:16px 24px;background:rgba(255,255,255,0.03);font-size:12px;color:#94A3B8;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+.rate-footer .updated{color:var(--amber-500);font-weight:500;}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);background:rgba(242,150,46,0.06);z-index:1;}
+.blob1{width:380px;height:380px;right:-150px;bottom:-150px;}
+@media(max-width:640px){.rate-head,.rate-row{grid-template-columns:1.6fr 1fr 1fr;font-size:12px;padding:14px 16px;}}
 
-  input:focus, textarea:focus { outline: none; }
+/* ---------- MAP CTA ---------- */
+.map-card{background:var(--slate-900);border-radius:24px;padding:48px;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;position:relative;overflow:hidden;}
+.map-card h3{color:#fff;font-size:26px;font-weight:700;}
+.map-card p{color:#94A3B8;margin-top:8px;max-width:420px;}
+.blob2{width:170px;height:170px;left:-50px;top:-50px;background:rgba(242,150,46,0.12);}
+@media(max-width:640px){.map-card{padding:32px;}}
+
+/* ---------- BRANDS ---------- */
+.brand-grid{margin-top:48px;display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+.brand-box{background:var(--offwhite);border:1px solid #E2E8F0;border-radius:18px;padding:38px 16px;display:flex;align-items:center;justify-content:center;transition:transform .35s, box-shadow .35s;}
+.brand-box:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 20px 40px rgba(11,18,32,0.12);}
+.brand-box p{font-family:'Oswald',sans-serif;font-size:20px;font-weight:700;color:#1B2A45;}
+@media(min-width:640px){.brand-grid{grid-template-columns:repeat(4,1fr);}}
+
+/* ---------- GALLERY ---------- */
+.gallery-grid{margin-top:48px;display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
+.gal-item{position:relative;border-radius:18px;overflow:hidden;height:210px;transition:transform .35s, box-shadow .35s;}
+.gal-item:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 20px 40px rgba(11,18,32,0.2);}
+.gal-item img{width:100%;height:100%;object-fit:cover;}
+.gal-overlay{position:absolute;inset:0;background:rgba(11,18,32,0.55);opacity:0;transition:opacity .3s;display:flex;align-items:flex-end;padding:16px;}
+.gal-item:hover .gal-overlay{opacity:1;}
+.gal-overlay p{color:#fff;font-size:14px;font-weight:500;}
+@media(min-width:640px){.gallery-grid{grid-template-columns:repeat(3,1fr);}.gal-item{height:250px;}}
+
+/* ---------- FOOTER / CONTACT ---------- */
+.footer{background:var(--slate-950);padding:100px 0 40px;}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:54px;}
+.footer h2{color:#fff;font-size:32px;font-weight:700;margin-top:10px;}
+.footer-text{color:#94A3B8;margin-top:16px;max-width:440px;}
+.info-list{margin-top:34px;display:flex;flex-direction:column;gap:20px;}
+.info-row{display:flex;align-items:flex-start;gap:16px;}
+.info-icon{width:44px;height:44px;border-radius:12px;background:rgba(242,150,46,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--amber-500);}
+.info-row .title{color:#fff;font-weight:500;}
+.info-row .desc{color:#94A3B8;font-size:14px;margin-top:2px;}
+.info-row a.desc:hover{color:var(--amber-500);}
+.footer-actions{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap;}
+.footer-actions .btn{padding:14px 24px;font-size:14px;}
+
+.form-card{background:var(--slate-900);border-radius:24px;padding:34px;}
+.form-card h3{color:#fff;font-size:22px;font-weight:700;}
+.form-card .sub{color:#94A3B8;font-size:14px;margin:6px 0 22px;}
+.form-group{margin-bottom:16px;}
+.form-group label{display:block;color:#CBD5E1;font-size:14px;font-weight:500;margin-bottom:8px;}
+.form-group input,.form-group textarea{width:100%;background:var(--slate-800);border:1px solid var(--slate-700);border-radius:12px;padding:13px 16px;color:#fff;font-size:14px;transition:border-color .25s;resize:none;}
+.form-group input::placeholder,.form-group textarea::placeholder{color:#64748B;}
+.form-group input:focus,.form-group textarea:focus{outline:none;border-color:var(--amber-500);}
+.submit-btn{width:100%;background:var(--amber-500);color:var(--slate-950);font-weight:600;padding:15px;border-radius:12px;border:none;font-size:15px;cursor:pointer;transition:background .25s;}
+.submit-btn:hover{background:var(--amber-600);}
+.form-success{display:none;margin-top:18px;background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.3);color:#4ADE80;font-size:13px;border-radius:12px;padding:14px 16px;align-items:center;gap:8px;}
+.form-success.show{display:flex;}
+
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.1);margin-top:70px;padding-top:28px;display:flex;flex-direction:column;align-items:center;gap:8px;color:#64748B;font-size:13px;text-align:center;}
+@media(min-width:640px){.footer-bottom{flex-direction:row;justify-content:space-between;}}
+@media(min-width:1024px){.footer-grid{grid-template-columns:1fr 1fr;}}
+
+/* ---------- WHATSAPP WIDGET ---------- */
+.wa-widget{position:fixed;bottom:24px;right:24px;z-index:998;width:62px;height:62px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px rgba(0,0,0,0.3);transition:transform .25s, background .25s;animation:pulseGlow 2.4s infinite;}
+.wa-widget:hover{background:#1ebc59;transform:scale(1.1);}
+
+/* ---------- REVEAL ANIMATION ---------- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease, transform .7s ease;}
+.reveal.is-visible{opacity:1;transform:translateY(0);}
+@media(prefers-reduced-motion:reduce){.reveal,.wa-widget,.btn-call-nav{animation:none !important;transition:none !important;}}
+
+.bounce{animation:bounce 1.6s infinite;}
+@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(6px);}}
 </style>
 </head>
-
-<body class="text-slate-900 antialiased">
+<body>
 
 <!-- ============ NAVBAR ============ -->
-<header id="navbar" class="fixed top-0 left-0 w-full z-50 glass-nav border-b border-white/10 transition-all">
-  <div class="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between h-[72px]">
-    <a href="#home" class="flex items-center gap-3">
-      <div class="w-10 h-10 rounded-lg stripe-accent flex items-center justify-center shrink-0 border border-white/20">
-        <span class="sr-only">Logo</span>
-      </div>
-      <div class="leading-tight">
-        <p class="font-display text-white text-lg sm:text-xl tracking-wide">ASHUTOSH</p>
-        <p class="text-amber-500 text-[10px] sm:text-xs font-semibold tracking-[0.25em] -mt-1">BUILDING MATERIAL</p>
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="brand">
+      <div class="brand-icon"></div>
+      <div class="brand-text">
+        <p class="brand-title">ASHUTOSH</p>
+        <p class="brand-sub">BUILDING MATERIAL</p>
       </div>
     </a>
-
-    <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-200">
-      <a href="#home" class="hover:text-amber-500 transition-colors">Home</a>
-      <a href="#calculator" class="hover:text-amber-500 transition-colors">Calculator</a>
-      <a href="#rates" class="hover:text-amber-500 transition-colors">आज का भाव</a>
-      <a href="#brands" class="hover:text-amber-500 transition-colors">Brands</a>
-      <a href="#gallery" class="hover:text-amber-500 transition-colors">Gallery</a>
-      <a href="#contact" class="hover:text-amber-500 transition-colors">Contact</a>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#calculator">Calculator</a>
+      <a href="#rates">आज का भाव</a>
+      <a href="#brands">Brands</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
     </nav>
-
-    <div class="flex items-center gap-3">
-      <a href="tel:8953673068" class="hidden sm:inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-slate-950 font-semibold px-4 py-2.5 rounded-full text-sm transition-all btn-pulse">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-        Call Now
-      </a>
-      <button id="menuBtn" class="lg:hidden text-white p-2" aria-label="Open menu">
-        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    <div class="nav-right">
+      <a href="tel:8953673068" class="btn-call-nav">📞 Call Now</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+        <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
     </div>
   </div>
-
-  <!-- Mobile menu -->
-  <div id="mobileMenu" class="hidden lg:hidden bg-slate-950/98 border-t border-white/10 px-6 py-5 space-y-4">
-    <a href="#home" class="block text-slate-200 font-medium">Home</a>
-    <a href="#calculator" class="block text-slate-200 font-medium">Calculator</a>
-    <a href="#rates" class="block text-slate-200 font-medium">आज का भाव</a>
-    <a href="#brands" class="block text-slate-200 font-medium">Brands</a>
-    <a href="#gallery" class="block text-slate-200 font-medium">Gallery</a>
-    <a href="#contact" class="block text-slate-200 font-medium">Contact</a>
-    <a href="tel:8953673068" class="block text-center bg-amber-500 text-slate-950 font-semibold py-3 rounded-full mt-2">Call Now: 89536 73068</a>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home">Home</a>
+    <a href="#calculator">Calculator</a>
+    <a href="#rates">आज का भाव</a>
+    <a href="#brands">Brands</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+    <a href="tel:8953673068" class="mobile-call">Call Now: 89536 73068</a>
   </div>
 </header>
 
 <!-- ============ HERO ============ -->
-<section id="home" class="hero-bg min-h-screen flex items-center pt-28 pb-20 relative">
-  <div class="max-w-7xl mx-auto px-5 sm:px-8 w-full">
-    <div class="max-w-3xl reveal">
-      <span class="inline-flex items-center gap-2 text-amber-500 font-semibold text-xs sm:text-sm tracking-[0.2em] uppercase mb-5 border border-amber-500/40 rounded-full px-4 py-1.5">
-        Sakaldiha · Chandauli · Uttar Pradesh
-      </span>
-      <h1 class="font-display text-white text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.05] tracking-tight">
-        BUILD YOUR <span class="text-amber-500">FOUNDATION</span><br class="hidden sm:block"> ON TRUST.
-      </h1>
-      <p class="text-slate-300 text-base sm:text-lg mt-6 max-w-xl leading-relaxed">
-        सीमेंट, सरिया, पुट्टी, गिट्टी और बालू — सबकुछ एक ही जगह। Genuine brands, fair daily rates and on-time delivery for every project in Sakaldiha &amp; Chandauli.
-      </p>
-      <div class="flex flex-wrap gap-4 mt-9">
-        <a href="tel:8953673068" class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-slate-950 font-semibold px-7 py-3.5 rounded-full transition-all hover:shadow-2xl hover:shadow-amber-500/30">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-          Call: 89536 73068
-        </a>
-        <a href="https://wa.me/918953673068" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold px-7 py-3.5 rounded-full transition-all backdrop-blur-sm">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0012.05 4a8.94 8.94 0 00-7.74 13.4L3 21l3.7-1.27a8.9 8.9 0 004.36 1.14h.01a8.94 8.94 0 008.94-8.94 8.87 8.87 0 00-2.41-6.61zm-5.55 13.7a7.4 7.4 0 01-3.78-1.03l-.27-.16-2.8.96.94-2.72-.18-.28a7.43 7.43 0 1113.81-3.86 7.43 7.43 0 01-7.72 7.09zm4.08-5.56c-.22-.11-1.31-.65-1.52-.72-.2-.08-.35-.11-.5.11-.15.22-.57.72-.7.87-.13.15-.26.16-.48.05-1.3-.65-2.16-1.16-3-2.63-.23-.39.23-.36.65-1.2.07-.15.04-.27-.03-.39-.07-.11-.62-1.5-.85-2.04-.22-.53-.45-.46-.62-.47-.16-.01-.34-.01-.53-.01-.18 0-.48.07-.74.34-.26.27-.99 1-.99 2.4 0 1.41 1.02 2.78 1.16 2.97.14.19 1.99 3.04 4.83 4.14 2.34.9 2.81.72 3.32.67.5-.05 1.6-.66 1.83-1.29.23-.63.23-1.18.16-1.29-.07-.11-.25-.18-.47-.29z"/></svg>
-          WhatsApp Us
-        </a>
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content reveal">
+      <span class="eyebrow">Sakaldiha · Chandauli · Uttar Pradesh</span>
+      <h1>BUILD YOUR <span>FOUNDATION</span> ON TRUST.</h1>
+      <p>सीमेंट, सरिया, पुट्टी, गिट्टी और बालू — सबकुछ एक ही जगह। Genuine brands, fair daily rates and on-time delivery for every project in Sakaldiha &amp; Chandauli.</p>
+      <div class="hero-actions">
+        <a href="tel:8953673068" class="btn btn-primary">📞 Call: 89536 73068</a>
+        <a href="https://wa.me/918953673068" target="_blank" rel="noopener" class="btn btn-ghost">💬 WhatsApp Us</a>
       </div>
-
-      <div class="grid grid-cols-3 gap-4 sm:gap-8 mt-14 max-w-lg border-t border-white/15 pt-7">
-        <div>
-          <p class="font-display text-amber-500 text-3xl sm:text-4xl font-bold">15+</p>
-          <p class="text-slate-400 text-xs sm:text-sm mt-1">Years Trust</p>
-        </div>
-        <div>
-          <p class="font-display text-amber-500 text-3xl sm:text-4xl font-bold">100%</p>
-          <p class="text-slate-400 text-xs sm:text-sm mt-1">Genuine Brands</p>
-        </div>
-        <div>
-          <p class="font-display text-amber-500 text-3xl sm:text-4xl font-bold">24h</p>
-          <p class="text-slate-400 text-xs sm:text-sm mt-1">Fast Delivery</p>
-        </div>
+      <div class="hero-stats">
+        <div><p class="stat-num">15+</p><p class="stat-label">Years Trust</p></div>
+        <div><p class="stat-num">100%</p><p class="stat-label">Genuine Brands</p></div>
+        <div><p class="stat-num">24h</p><p class="stat-label">Fast Delivery</p></div>
       </div>
     </div>
   </div>
-
-  <!-- scroll cue -->
-  <a href="#calculator" class="hidden sm:flex absolute bottom-8 left-1/2 -translate-x-1/2 flex-col items-center gap-2 text-slate-400 hover:text-amber-500 transition-colors">
-    <span class="text-xs tracking-widest uppercase">Scroll</span>
-    <svg class="w-5 h-5 animate-bounce" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+  <a href="#calculator" class="scroll-cue">
+    <span>Scroll</span>
+    <svg class="bounce" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
   </a>
 </section>
 
-<!-- ============ PRODUCTS STRIP ============ -->
-<section class="bg-slate-950 py-5 border-y border-amber-500/20 overflow-hidden">
-  <div class="flex gap-10 sm:gap-16 whitespace-nowrap text-slate-300 font-display text-sm sm:text-base uppercase tracking-widest justify-center flex-wrap items-center px-5">
-    <span>Cement</span><span class="text-amber-500">•</span>
-    <span>Sariya (TMT Bars)</span><span class="text-amber-500">•</span>
-    <span>Putti</span><span class="text-amber-500">•</span>
-    <span>Gitti</span><span class="text-amber-500">•</span>
-    <span>Balu</span><span class="text-amber-500">•</span>
+<!-- ============ PRODUCT STRIP ============ -->
+<section class="strip">
+  <div class="strip-inner">
+    <span>Cement</span><span class="dot">•</span>
+    <span>Sariya (TMT Bars)</span><span class="dot">•</span>
+    <span>Putti</span><span class="dot">•</span>
+    <span>Gitti</span><span class="dot">•</span>
+    <span>Balu</span><span class="dot">•</span>
     <span>All Construction Supplies</span>
   </div>
 </section>
 
-<!-- ============ MATERIAL CALCULATOR ============ -->
-<section id="calculator" class="py-20 sm:py-28 bg-offwhite">
-  <div class="max-w-7xl mx-auto px-5 sm:px-8">
-    <div class="text-center max-w-2xl mx-auto reveal">
-      <span class="text-amber-600 font-semibold text-sm tracking-[0.2em] uppercase">Smart Estimator</span>
-      <h2 class="font-display text-3xl sm:text-5xl font-bold text-slate-900 mt-3">Material Calculator</h2>
-      <p class="text-slate-500 mt-4">अपने प्लॉट का क्षेत्रफल डालें और तुरंत Cement, Sariya, Balu और Gitti का अनुमानित estimate पाएं।</p>
+<!-- ============ CALCULATOR ============ -->
+<section class="section" id="calculator">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-tag">Smart Estimator</span>
+      <h2>Material Calculator</h2>
+      <p>अपने प्लॉट का क्षेत्रफल डालें और तुरंत Cement, Sariya, Balu और Gitti का अनुमानित estimate पाएं।</p>
     </div>
 
-    <div class="mt-12 grid lg:grid-cols-5 gap-8">
-      <!-- Input card -->
-      <div class="lg:col-span-2 bg-slate-900 rounded-3xl p-7 sm:p-9 shadow-xl reveal">
-        <label for="plotArea" class="block text-slate-300 font-medium mb-3">Plot Area (in Sq. Ft.)</label>
-        <div class="flex items-center bg-slate-800 rounded-2xl px-5 py-4 border border-slate-700 focus-within:border-amber-500 transition-colors">
-          <input id="plotArea" type="number" min="0" placeholder="e.g. 1200" class="bg-transparent w-full text-white text-2xl font-display outline-none placeholder:text-slate-500">
-          <span class="text-slate-400 font-medium">sq.ft.</span>
+    <div class="calc-grid">
+      <div class="calc-card reveal">
+        <label class="field-label" for="plotArea">Plot Area (in Sq. Ft.)</label>
+        <div class="field-box">
+          <input id="plotArea" type="number" min="0" placeholder="e.g. 1200">
+          <span>sq.ft.</span>
         </div>
-
-        <label for="floors" class="block text-slate-300 font-medium mt-6 mb-3">Number of Floors</label>
-        <div class="flex items-center bg-slate-800 rounded-2xl px-5 py-4 border border-slate-700 focus-within:border-amber-500 transition-colors">
-          <input id="floors" type="number" min="1" value="1" class="bg-transparent w-full text-white text-2xl font-display outline-none">
-          <span class="text-slate-400 font-medium">floor(s)</span>
+        <label class="field-label" style="margin-top:22px;" for="floors">Number of Floors</label>
+        <div class="field-box">
+          <input id="floors" type="number" min="1" value="1">
+          <span>floor(s)</span>
         </div>
-
-        <button id="calcBtn" class="w-full mt-7 bg-amber-500 hover:bg-amber-600 text-slate-950 font-semibold py-4 rounded-2xl transition-all flex items-center justify-center gap-2">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 0v6m0-6L9 13M5 21h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
-          Estimate Calculate करें
-        </button>
-        <p class="text-slate-500 text-xs mt-4 leading-relaxed">* यह केवल एक rough estimate है। सटीक quantity के लिए हमारी टीम से संपर्क करें।</p>
+        <button class="calc-btn" id="calcBtn">⚡ Estimate Calculate करें</button>
+        <p class="calc-note">* यह केवल एक rough estimate है। सटीक quantity के लिए हमारी टीम से संपर्क करें।</p>
       </div>
 
-      <!-- Results -->
-      <div class="lg:col-span-3 grid sm:grid-cols-2 gap-5">
-        <div class="bg-white rounded-2xl p-6 border border-slate-200 card-hover">
-          <div class="w-12 h-12 rounded-xl bg-amber-500/15 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6 text-amber-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
-          </div>
-          <p class="text-slate-500 text-sm font-medium">Cement Required</p>
-          <p id="resCement" class="font-display text-3xl sm:text-4xl font-bold text-slate-900 mt-1">--</p>
-          <p class="text-slate-400 text-xs mt-1">bags (50kg each)</p>
+      <div class="calc-results">
+        <div class="result-card">
+          <div class="result-icon">🧱</div>
+          <p class="label">Cement Required</p>
+          <p class="value" id="resCement">--</p>
+          <p class="unit">bags (50kg each)</p>
         </div>
-
-        <div class="bg-white rounded-2xl p-6 border border-slate-200 card-hover">
-          <div class="w-12 h-12 rounded-xl bg-amber-500/15 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6 text-amber-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
-          </div>
-          <p class="text-slate-500 text-sm font-medium">Sariya (TMT Bars)</p>
-          <p id="resSariya" class="font-display text-3xl sm:text-4xl font-bold text-slate-900 mt-1">--</p>
-          <p class="text-slate-400 text-xs mt-1">kg approx.</p>
-        </div>
-
-        <div class="bg-white rounded-2xl p-6 border border-slate-200 card-hover">
-          <div class="w-12 h-12 rounded-xl bg-amber-500/15 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6 text-amber-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h10a4 4 0 004-4M3 15V9a4 4 0 014-4h10a4 4 0 014 4v6M3 15h18"/></svg>
-          </div>
-          <p class="text-slate-500 text-sm font-medium">Balu (Sand)</p>
-          <p id="resBalu" class="font-display text-3xl sm:text-4xl font-bold text-slate-900 mt-1">--</p>
-          <p class="text-slate-400 text-xs mt-1">cubic ft. approx.</p>
-        </div>
-
-        <div class="bg-white rounded-2xl p-6 border border-slate-200 card-hover">
-          <div class="w-12 h-12 rounded-xl bg-amber-500/15 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6 text-amber-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
-          </div>
-          <p class="text-slate-500 text-sm font-medium">Gitti (Aggregate)</p>
-          <p id="resGitti" class="font-display text-3xl sm:text-4xl font-bold text-slate-900 mt-1">--</p>
-          <p class="text-slate-400 text-xs mt-1">cubic ft. approx.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ DAILY RATE CARD ============ -->
-<section id="rates" class="py-20 sm:py-28 bg-slate-950 relative overflow-hidden">
-  <div class="max-w-6xl mx-auto px-5 sm:px-8 relative z-10">
-    <div class="text-center max-w-2xl mx-auto reveal">
-      <span class="text-amber-500 font-semibold text-sm tracking-[0.2em] uppercase">Updated Daily</span>
-      <h2 class="font-display text-3xl sm:text-5xl font-bold text-white mt-3">आज का भाव</h2>
-      <p class="text-slate-400 mt-4">Transparent, fair pricing — updated every day. Bulk orders के लिए special rates उपलब्ध हैं।</p>
-    </div>
-
-    <!-- EDITABLE RATE TABLE: update values below as needed -->
-    <div class="mt-12 bg-slate-900 rounded-3xl border border-slate-800 overflow-hidden reveal">
-      <div class="grid grid-cols-3 bg-amber-500 text-slate-950 font-display text-sm sm:text-base font-semibold px-6 sm:px-8 py-4">
-        <span>Item</span>
-        <span class="text-center">Unit</span>
-        <span class="text-right">Price (₹)</span>
-      </div>
-
-      <div id="rateTable" class="divide-y divide-slate-800">
-        <!-- rows injected via JS from RATE_DATA -->
-      </div>
-
-      <div class="px-6 sm:px-8 py-4 bg-slate-800/50 text-xs text-slate-400 flex items-center justify-between flex-wrap gap-2">
-        <span>* Rates may vary with market &amp; transport cost. Final billing पर confirm करें।</span>
-        <span id="lastUpdated" class="text-amber-500 font-medium"></span>
-      </div>
-    </div>
-  </div>
-  <div class="absolute -right-32 -bottom-32 w-96 h-96 rounded-full bg-amber-500/5 blur-3xl"></div>
-</section>
-
-<!-- ============ MAP / ROUTE CTA ============ -->
-<section class="py-16 sm:py-20 bg-offwhite">
-  <div class="max-w-5xl mx-auto px-5 sm:px-8">
-    <div class="bg-slate-900 rounded-3xl p-8 sm:p-12 flex flex-col md:flex-row items-center justify-between gap-8 reveal relative overflow-hidden">
-      <div class="relative z-10">
-        <h3 class="font-display text-2xl sm:text-3xl font-bold text-white">दुकान ढूंढने में परेशानी?</h3>
-        <p class="text-slate-400 mt-2 max-w-md">Sakaldiha, Chandauli, Uttar Pradesh — एक क्लिक में Google Maps पर सीधा रास्ता पाएं।</p>
-      </div>
-      <a href="https://www.google.com/maps/search/?api=1&query=Sakaldiha%2C+Chandauli%2C+Uttar+Pradesh" target="_blank" rel="noopener"
-        class="relative z-10 shrink-0 inline-flex items-center gap-3 bg-amber-500 hover:bg-amber-600 text-slate-950 font-semibold px-7 py-4 rounded-full transition-all hover:shadow-2xl hover:shadow-amber-500/30 whitespace-nowrap">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-        दुकान का रास्ता देखें
-      </a>
-      <div class="absolute -left-10 -top-10 w-40 h-40 rounded-full bg-amber-500/10 blur-2xl"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ BRANDS ============ -->
-<section id="brands" class="py-20 sm:py-28 bg-white">
-  <div class="max-w-7xl mx-auto px-5 sm:px-8">
-    <div class="text-center max-w-2xl mx-auto reveal">
-      <span class="text-amber-600 font-semibold text-sm tracking-[0.2em] uppercase">Trusted Partners</span>
-      <h2 class="font-display text-3xl sm:text-5xl font-bold text-slate-900 mt-3">Top Brands We Deal In</h2>
-      <p class="text-slate-500 mt-4">100% genuine, certified products — no compromise on quality.</p>
-    </div>
-
-    <div class="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-5">
-      <div class="card-hover bg-offwhite border border-slate-200 rou
+        <div class="result-card">
+          <div class="result-icon">🔩</div>
+          <p class="label">Sariya (TMT Bars)</p>
+          <p class="value" id="resSariya">--</p>
+          <p class=
